@@ -1,0 +1,12 @@
+,nilai
+Accuracy,0.9938
+Balanced Accuracy,0.9772
+Precision (macro),0.9872
+Recall (macro),0.9772
+F1 (macro),0.9819
+Precision (weighted),0.9937
+Recall (weighted),0.9938
+F1 (weighted),0.9937
+ROC-AUC (OvR macro),0.9996
+Cohen's Kappa,0.9922
+Matthews Corr. Coef.,0.9922
